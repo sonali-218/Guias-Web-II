@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Once Upon a Broken Heart — Stephanie Garber</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: system-ui, sans-serif;
+
+        --color-lavender: #cdb4db;
+        --color-pinkLight: #ffc8dd;
+        --color-pink: #ffafcc;
+        --color-blueLight: #bde0fe;
+        --color-blue: #a2d2ff;
+
+        --color-bg: #fafafc;
+        --color-text: #1f2937;
+        --color-muted: #6b7280;
+      }
+    </style>
+  </head>
+
+  <body class="font-sans bg-bg text-text">
+
+    <!-- Título -->
+    <section class="bg-lavender/40">
+      <div class="max-w-6xl mx-auto px-6 py-24 text-center">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-semibold mb-6">
+          Once Upon a Broken Heart
+        </h1>
+        <p class="max-w-2xl mx-auto text-lg md:text-xl mb-10">
+          Mi serie preferida de fantasía romántica, la cual consiste de tres libros escritos por Stephanie Garber
+        </p>
+        <a
+          href="#books"
+          class="inline-block border border-text/20 px-8 py-4 rounded-full hover:bg-white transition"
+        >
+          Ver libros
+        </a>
+      </div>
+    </section>
+
+    <section class="py-24 bg-bg">
+      <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-semibold mb-6">Sobre la saga</h2>
+          <p class="text-muted leading-8">
+            La saga OUBH trata sobre Evangeline Fox, quien hace un trato con Jacks para detener la boda de su amado. A cambio, promete tres besos, lo que desencadena una historia llena de magia, maldiciones y secretos inesperados, donde se exploran temas como el amor, la traición, el amor propio y el hecho de trabajar por tu propio final feliz.
+          </p>
+        </div>
+        <img
+          src="../images/sagaOUBH.jpg"
+          alt="Castillo"
+          class="rounded-2xl shadow-sm w-full"
+        />
+      </div>
+    </section> 
+
+    <!-- Libros -->
+    <section id="books" class="py-24 bg-pinkLight/60">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-16">Libros</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          
+          <div class="relative group rounded-2xl overflow-hidden shadow-sm">
+            <img
+              src="../images/firstBook.jpg"
+              alt="Once Upon a Broken Heart"
+              class="w-full h-72 object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-white/90 flex flex-col justify-center items-center text-center px-6 opacity-0 group-hover:opacity-100 transition">
+              <h3 class="font-medium mb-3">Once Upon a Broken Heart</h3>
+              <p class="text-muted text-sm">
+                Evangeline cree en que su final feliz está escrito, hasta que un trato con el Príncipe de Corazones cambia todo.
+              </p>
+            </div>
+          </div>
+
+          <div class="relative group rounded-2xl overflow-hidden shadow-sm">
+            <img
+              src="../images/SecondBook.jpg"
+              alt="The Ballad of Never After"
+              class="w-full h-72 object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-white/90 flex flex-col justify-center items-center text-center px-6 opacity-0 group-hover:opacity-100 transition">
+              <h3 class="font-medium mb-3">The Ballad of Never After</h3>
+              <p class="text-muted text-sm">
+                Las consecuencias del trato obligan a Evangeline a creer solo en su propia magia, sin embargo, no cree tener la suficiente autoconfianza.
+              </p>
+            </div>
+          </div>
+
+          <div class="relative group rounded-2xl overflow-hidden shadow-sm">
+            <img
+              src="../images/thirdBook.jpg"
+              alt="A Curse for True Love"
+              class="w-full h-72 object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-white/90 flex flex-col justify-center items-center text-center px-6 opacity-0 group-hover:opacity-100 transition">
+              <h3 class="font-medium mb-3">A Curse for True Love</h3>
+              <p class="text-muted text-sm">
+                Evangeline tiene todo lo que ella creía que la iba a hacer feliz en su vida, pero una nueva amenaza que no parece recordar la atormenta.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-bg">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-16">Personajes</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+          <div class="bg-white p-6 rounded-2xl shadow-sm">
+            <img
+              src="../images/Evangeline.jpg"
+              alt="Evangeline"
+              class="rounded-xl mb-4 w-full h-40 object-cover"
+            />
+            <h3 class="font-medium mb-1">Evangeline Fox</h3>
+            <p class="text-muted text-sm">Protagonista</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm">
+            <img
+              src="../images/Jacks.jpg"
+              alt="Jacks"
+              class="rounded-xl mb-4 w-full h-40 object-cover"
+            />
+            <h3 class="font-medium mb-1">Jacks</h3>
+            <p class="text-muted text-sm">Príncipe de Corazones</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm">
+            <img
+              src="../images/apollo.jpg"
+              alt="Apollo"
+              class="rounded-xl mb-4 w-full h-40 object-cover"
+            />
+            <h3 class="font-medium mb-1">Apollo</h3>
+            <p class="text-muted text-sm">Príncipe heredero</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm">
+            <img
+              src="../images/lala.jpg"
+              alt="Lala"
+              class="rounded-xl mb-4 w-full h-40 object-cover"
+            />
+            <h3 class="font-medium mb-1">Lala</h3>
+            <p class="text-muted text-sm">Vampira</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-blueLight/50">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-16 text-center">Temas</h2>
+
+        <div class="space-y-12 max-w-3xl mx-auto">
+          <div class="flex items-start space-x-6">
+            <div class="bg-pink/50 p-3 rounded-full">
+              <i data-lucide="heart" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-medium mb-1">Amor</h3>
+              <p class="text-muted text-sm">
+                Relaciones que demuestran que el amor requiere esfuerzo y capacidad de tomar decisiones difíciles.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start space-x-6">
+            <div class="bg-lavender/60 p-3 rounded-full">
+              <i data-lucide="infinity" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-medium mb-1">Destino</h3>
+              <p class="text-muted text-sm">
+                Hay cosas que debemos vivir para seguir creciendo como personas, es inevitable.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start space-x-6">
+            <div class="bg-blue/60 p-3 rounded-full">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-medium mb-1">Elección</h3>
+              <p class="text-muted text-sm">
+                Tenemos la capacidad de razonar lo que consideramos mejor para nosotros, sin ser egoístas con los demás.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-12 bg-bg">
+      <div class="max-w-6xl mx-auto px-6 text-center text-muted text-sm">
+        2026 Ali's Favorite Saga — Once Upon a Broken Heart
+      </div>
+    </footer>
+
+    <script>
+      lucide.createIcons();
+    </script>
+
+  </body>
+</html>
